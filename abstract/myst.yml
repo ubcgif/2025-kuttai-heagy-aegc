@@ -46,13 +46,11 @@ project:
     - geophysical inversion
     - physical properties
     - ADMM
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: pdf
       url: 2025-aegc-abstract.pdf
-      static: true
     - title: slides
       url: presentation/2025-aegc-presentation.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
